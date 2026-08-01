@@ -6,6 +6,9 @@ namespace Assets.Scripts
 {
     public class PlayerController : MonoBehaviour
     {
+        [SerializeField]
+        private int winningScore = 7;
+
         private int score;
 
         [SerializeField]
@@ -26,12 +29,16 @@ namespace Assets.Scripts
 
         private void OnTriggerEnter2D(Collider2D other)
         {
-            if (other.CompareTag("Collectible"))
+            if (other.TryGetComponent(out Collectible collectible))
             {
-                score++;
+                score += collectible.Points;
                 UpdateScoreText();
                 Destroy(other.gameObject);
-                if (score >= 5) { winPanel.SetActive(true); }
+
+                if (score >= winningScore)
+                {
+                    winPanel.SetActive(true);
+                }
             }
         }
 
