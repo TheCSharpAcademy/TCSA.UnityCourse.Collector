@@ -25,6 +25,11 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
+        MovePlayer();
+    }
+
+    private void MovePlayer()
+    {
         Vector2 movement = inputActions.Player.Move.ReadValue<Vector2>();
 
         transform.position += new Vector3(movement.x, movement.y, 0) * 5f * Time.deltaTime;
