@@ -19,10 +19,10 @@ namespace Assets.Scripts
             playerController.CollectionChanged -= UpdateDisplay;
         }
 
-        private void UpdateDisplay(int score, int appleCount, int bananaCount)
+        private void UpdateDisplay(int score, int appleCount, int bananaCount, int orangeCount)
         {
             scoreText.text = $"Score: {score}";
-            collectionText.text = $"Apples: {appleCount} Bananas: {bananaCount}";
+            collectionText.text = $"Apples: {appleCount} Bananas: {bananaCount} Oranges: {orangeCount}";
         }
 
     }

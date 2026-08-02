@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 1422783489603347374}
   - component: {fileID: 8476769900713791513}
   - component: {fileID: 6475991442189685577}
-  - component: {fileID: -4512586038327455691}
+  - component: {fileID: -8717412952633046059}
   m_Layer: 0
   m_Name: BananaCollectible
   m_TagString: Collectible
@@ -130,7 +130,7 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!114 &-4512586038327455691
+--- !u!114 &-8717412952633046059
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -139,6 +139,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 8845067621105386947}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 62f1ed8277c6eb846a56e0744061043e, type: 3}
+  m_Script: {fileID: 11500000, guid: b80b5c2ee64526a4f856c2e34b24c909, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Assets.Scripts.BananaCollectible
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Scripts.Collectible
+  data: {fileID: 11400000, guid: 9c16951067a0ec340ba5c982b3cdd4ee, type: 2}

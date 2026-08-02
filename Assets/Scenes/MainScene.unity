@@ -268,6 +268,7 @@ GameObject:
   - component: {fileID: 372113574}
   - component: {fileID: 372113573}
   - component: {fileID: 372113572}
+  - component: {fileID: 372113576}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -361,6 +362,21 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &372113576
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 372113571}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fcdbfe6ae973f14398738d784466638, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Scripts.GameUI
+  playerController: {fileID: 1840971383}
+  scoreText: {fileID: 1812740352}
+  collectionText: {fileID: 2049464832}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -661,7 +677,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8845067621105386947, guid: aa2e05f1f15ec8747aaa2a65c609304e, type: 3}
       propertyPath: m_Name
-      value: Collectible (2)
+      value: AppleCollectible
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -741,6 +757,71 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 62ba7f76e9d711041b4e5ce5f95bbafe, type: 3}
+--- !u!1001 &965542874
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1422783489603347374, guid: bd42cb89c539b6e4c97eda9dd50e5e7e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.19
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422783489603347374, guid: bd42cb89c539b6e4c97eda9dd50e5e7e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.84
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422783489603347374, guid: bd42cb89c539b6e4c97eda9dd50e5e7e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422783489603347374, guid: bd42cb89c539b6e4c97eda9dd50e5e7e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422783489603347374, guid: bd42cb89c539b6e4c97eda9dd50e5e7e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422783489603347374, guid: bd42cb89c539b6e4c97eda9dd50e5e7e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422783489603347374, guid: bd42cb89c539b6e4c97eda9dd50e5e7e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422783489603347374, guid: bd42cb89c539b6e4c97eda9dd50e5e7e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422783489603347374, guid: bd42cb89c539b6e4c97eda9dd50e5e7e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422783489603347374, guid: bd42cb89c539b6e4c97eda9dd50e5e7e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8476769900713791513, guid: bd42cb89c539b6e4c97eda9dd50e5e7e, type: 3}
+      propertyPath: m_Radius
+      value: 0.22590888
+      objectReference: {fileID: 0}
+    - target: {fileID: 8476769900713791513, guid: bd42cb89c539b6e4c97eda9dd50e5e7e, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.012458682
+      objectReference: {fileID: 0}
+    - target: {fileID: 8845067621105386947, guid: bd42cb89c539b6e4c97eda9dd50e5e7e, type: 3}
+      propertyPath: m_Name
+      value: OrangeCollectible
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bd42cb89c539b6e4c97eda9dd50e5e7e, type: 3}
 --- !u!1 &970648976
 GameObject:
   m_ObjectHideFlags: 0
@@ -1015,7 +1096,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8845067621105386947, guid: aa2e05f1f15ec8747aaa2a65c609304e, type: 3}
       propertyPath: m_Name
-      value: Collectible (1)
+      value: AppleCollectible 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1473,9 +1554,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: baef2bd362267e948a7f8c8e02d1f740, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  winningScore: 7
-  scoreText: {fileID: 1812740352}
-  collectionText: {fileID: 2049464832}
+  winningScore: 8
   winPanel: {fileID: 1948035889}
 --- !u!114 &1840971384
 MonoBehaviour:
@@ -1490,71 +1569,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Scripts.PlayerMovement
   moveSpeed: 5
---- !u!1001 &1844211633
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 1422783489603347374, guid: aa2e05f1f15ec8747aaa2a65c609304e, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.75
-      objectReference: {fileID: 0}
-    - target: {fileID: 1422783489603347374, guid: aa2e05f1f15ec8747aaa2a65c609304e, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 3.69
-      objectReference: {fileID: 0}
-    - target: {fileID: 1422783489603347374, guid: aa2e05f1f15ec8747aaa2a65c609304e, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1422783489603347374, guid: aa2e05f1f15ec8747aaa2a65c609304e, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1422783489603347374, guid: aa2e05f1f15ec8747aaa2a65c609304e, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1422783489603347374, guid: aa2e05f1f15ec8747aaa2a65c609304e, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1422783489603347374, guid: aa2e05f1f15ec8747aaa2a65c609304e, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1422783489603347374, guid: aa2e05f1f15ec8747aaa2a65c609304e, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1422783489603347374, guid: aa2e05f1f15ec8747aaa2a65c609304e, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1422783489603347374, guid: aa2e05f1f15ec8747aaa2a65c609304e, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8476769900713791513, guid: aa2e05f1f15ec8747aaa2a65c609304e, type: 3}
-      propertyPath: m_Radius
-      value: 0.18635058
-      objectReference: {fileID: 0}
-    - target: {fileID: 8476769900713791513, guid: aa2e05f1f15ec8747aaa2a65c609304e, type: 3}
-      propertyPath: m_Offset.y
-      value: -0.020235538
-      objectReference: {fileID: 0}
-    - target: {fileID: 8845067621105386947, guid: aa2e05f1f15ec8747aaa2a65c609304e, type: 3}
-      propertyPath: m_Name
-      value: Collectible (3)
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: aa2e05f1f15ec8747aaa2a65c609304e, type: 3}
 --- !u!1 &1948035889
 GameObject:
   m_ObjectHideFlags: 0
@@ -1919,7 +1933,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8845067621105386947, guid: aa2e05f1f15ec8747aaa2a65c609304e, type: 3}
       propertyPath: m_Name
-      value: Collectible
+      value: AppleCollectible 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1934,10 +1948,10 @@ SceneRoots:
   - {fileID: 619394802}
   - {fileID: 372113575}
   - {fileID: 1101896137}
+  - {fileID: 667664048}
   - {fileID: 765439803387025747}
   - {fileID: 1300484402}
-  - {fileID: 667664048}
-  - {fileID: 1844211633}
+  - {fileID: 908384191}
+  - {fileID: 965542874}
   - {fileID: 1840971382}
   - {fileID: 2042412600}
-  - {fileID: 908384191}

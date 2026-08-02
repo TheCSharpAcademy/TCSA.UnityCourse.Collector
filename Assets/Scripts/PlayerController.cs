@@ -10,9 +10,9 @@ namespace Assets.Scripts
         private readonly List<string> collectedItems = new();
         private int score;
 
-        public event Action<int, int, int> CollectionChanged;
+        public event Action<int, int, int, int> CollectionChanged;
 
-        [SerializeField] private int winningScore = 7;
+        [SerializeField] private int winningScore = 8;
         [SerializeField] private GameObject winPanel;
 
         private void Start()
@@ -46,6 +46,7 @@ namespace Assets.Scripts
         {
             int appleCount = 0;
             int bananaCount = 0;
+            int orangeCount = 0;
 
             foreach (string item in collectedItems)
             {
@@ -57,9 +58,13 @@ namespace Assets.Scripts
                 {
                     bananaCount++;
                 }
+                else if (item == "Orange")
+                {
+                    orangeCount++;
+                }
             }
 
-            CollectionChanged?.Invoke(score, appleCount, bananaCount);
+            CollectionChanged?.Invoke(score, appleCount, bananaCount, orangeCount);
         }
 
     }

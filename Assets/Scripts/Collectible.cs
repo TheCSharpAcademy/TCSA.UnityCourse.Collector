@@ -2,9 +2,10 @@
 
 namespace Assets.Scripts
 {
-    public abstract class Collectible: MonoBehaviour, ICollectible
+    public class Collectible: MonoBehaviour, ICollectible
     {
-        public abstract int Points { get; }
-        public abstract string DisplayName { get; }
+        [SerializeField] private CollectibleData data;
+        public virtual int Points => data.Points;
+        public virtual string DisplayName => data.DisplayName;
     }
 }
