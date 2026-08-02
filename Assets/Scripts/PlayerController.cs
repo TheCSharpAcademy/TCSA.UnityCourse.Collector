@@ -1,5 +1,5 @@
+using System;
 using System.Collections.Generic;
-using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -10,15 +10,14 @@ namespace Assets.Scripts
         private readonly List<string> collectedItems = new();
         private int score;
 
+        public event Action<int, int, int> CollectionChanged;
+
         [SerializeField] private int winningScore = 7;
-        [SerializeField] private TextMeshProUGUI scoreText;
-        [SerializeField] private TextMeshProUGUI collectionText;
         [SerializeField] private GameObject winPanel;
 
         private void Start()
         {
-            UpdateScoreText();
-            UpdateCollectionText();
+            NotifyCollectionChanged();
         }
 
         public void RestartGame()
@@ -33,8 +32,7 @@ namespace Assets.Scripts
                 score += collectible.Points;
                 collectedItems.Add(collectible.DisplayName);
 
-                UpdateScoreText();
-                UpdateCollectionText();
+                NotifyCollectionChanged();
                 Destroy(other.gameObject);
 
                 if (score >= winningScore)
@@ -44,12 +42,7 @@ namespace Assets.Scripts
             }
         }
 
-        private void UpdateScoreText()
-        {
-            scoreText.text = $"Score: {score}";
-        }
-
-        private void UpdateCollectionText()
+        private void NotifyCollectionChanged()
         {
             int appleCount = 0;
             int bananaCount = 0;
@@ -66,7 +59,7 @@ namespace Assets.Scripts
                 }
             }
 
-            collectionText.text = $"Apples: {appleCount} | Bananas: {bananaCount}";
+            CollectionChanged?.Invoke(score, appleCount, bananaCount);
         }
 
     }
