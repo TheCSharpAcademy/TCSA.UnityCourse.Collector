@@ -2,9 +2,9 @@
 
 namespace Assets.Scripts
 {
-    public class Collectible: MonoBehaviour
+    public abstract class Collectible: MonoBehaviour, ICollectible
     {
-        public virtual int Points => 1;
-        public virtual string DisplayName => "Apple";
+        public abstract int Points { get; }
+        public abstract string DisplayName { get; }
     }
 }

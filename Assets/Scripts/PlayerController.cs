@@ -27,7 +27,7 @@ namespace Assets.Scripts
 
         private void OnTriggerEnter2D(Collider2D other)
         {
-            if (other.TryGetComponent(out Collectible collectible))
+            if (other.TryGetComponent(out ICollectible collectible))
             {
                 score += collectible.Points;
                 collectedItems.Add(collectible.DisplayName);

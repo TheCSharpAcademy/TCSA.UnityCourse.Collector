@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 1422783489603347374}
   - component: {fileID: 3409961764975752156}
   - component: {fileID: 8476769900713791513}
-  - component: {fileID: -1013179033978255984}
+  - component: {fileID: 8014981072369001537}
   m_Layer: 0
   m_Name: Collectible
   m_TagString: Collectible
@@ -130,7 +130,7 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.5
---- !u!114 &-1013179033978255984
+--- !u!114 &8014981072369001537
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -139,6 +139,6 @@ MonoBehaviour:
   m_GameObject: {fileID: 8845067621105386947}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b80b5c2ee64526a4f856c2e34b24c909, type: 3}
+  m_Script: {fileID: 11500000, guid: 1fefa99beb6937f49ace49201761cad2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Assets.Scripts.Collectible
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Scripts.AppleCollectible
